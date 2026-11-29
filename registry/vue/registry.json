@@ -1,0 +1,669 @@
+{
+  "$schema": "https://shadcn-vue.com/schema/registry.json",
+  "name": "nomadicode-vue",
+  "homepage": "https://ui.nomadicode.com",
+  "items": [
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "Utils",
+      "description": "cn() helper that merges Tailwind classes.",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "registry/vue/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "app/lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "color-scheme",
+      "type": "registry:composable",
+      "title": "Color Scheme",
+      "description": "useColorScheme() over @nuxtjs/color-mode. Add the module with colorMode: { classSuffix: '', preference: 'system' }.",
+      "dependencies": ["@nuxtjs/color-mode"],
+      "files": [
+        {
+          "path": "registry/vue/composables/useColorScheme.ts",
+          "type": "registry:composable",
+          "target": "app/composables/useColorScheme.ts"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "Animated loading indicator with a status role.",
+      "dependencies": ["@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/spinner/Spinner.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/spinner/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Button with variants, sizes and a loading state.",
+      "dependencies": ["reka-ui", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/spinner"],
+      "files": [
+        {
+          "path": "registry/vue/ui/button/Button.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/button/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "text",
+      "type": "registry:ui",
+      "title": "Text",
+      "description": "Typography primitive whose variant picks the element.",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/text/Text.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/text/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "icon",
+      "type": "registry:ui",
+      "title": "Icon",
+      "description": "Decorative lucide icon that follows the text colour.",
+      "dependencies": ["@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/icon/Icon.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/icon/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Card container with header, title, description, action, content and footer.",
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/card/Card.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardAction.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardDescription.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardFooter.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardHeader.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/CardTitle.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/card/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Text input with sizes and invalid styling.",
+      "dependencies": ["@vueuse/core", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/input/Input.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/input/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Multi-line text input.",
+      "dependencies": ["@vueuse/core"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/textarea/Textarea.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/textarea/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Accessible form label.",
+      "dependencies": ["reka-ui", "@vueuse/core"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/label/Label.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/label/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Checkbox with indicator.",
+      "dependencies": ["reka-ui", "@vueuse/core", "@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/checkbox/Checkbox.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/checkbox/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Toggle switch with sizes.",
+      "dependencies": ["reka-ui", "@vueuse/core", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/switch/Switch.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/switch/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Small status label.",
+      "dependencies": ["reka-ui", "@vueuse/core", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/badge/Badge.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/badge/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "User image with fallback and sizes.",
+      "dependencies": ["reka-ui", "@vueuse/core", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/avatar/Avatar.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/avatar/AvatarFallback.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/avatar/AvatarImage.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/avatar/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Horizontal or vertical divider.",
+      "dependencies": ["reka-ui", "@vueuse/core"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/separator/Separator.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/separator/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Loading placeholder.",
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/skeleton/Skeleton.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/skeleton/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "description": "Callout with optional leading icon.",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/alert/Alert.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/alert/AlertDescription.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/alert/AlertTitle.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/alert/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Modal dialog.",
+      "dependencies": ["reka-ui", "@vueuse/core", "@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/dialog/Dialog.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogClose.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogDescription.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogFooter.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogHeader.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogOverlay.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogTitle.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/DialogTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dialog/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Dialog that slides in from a screen edge.",
+      "dependencies": ["reka-ui", "@vueuse/core", "@lucide/vue", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/sheet/Sheet.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetClose.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetDescription.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetFooter.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetHeader.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetOverlay.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetTitle.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/SheetTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/sheet/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown Menu",
+      "description": "Menu of actions or options opened from a trigger.",
+      "dependencies": ["reka-ui", "@vueuse/core", "@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenu.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuCheckboxItem.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuGroup.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuItem.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuLabel.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuRadioGroup.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuRadioItem.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuSeparator.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuShortcut.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuSub.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuSubContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuSubTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/DropdownMenuTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/dropdown-menu/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Hover and focus hint.",
+      "dependencies": ["reka-ui", "@vueuse/core"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/tooltip/Tooltip.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tooltip/TooltipContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tooltip/TooltipProvider.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tooltip/TooltipTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tooltip/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Pick one value from a list.",
+      "dependencies": ["reka-ui", "@vueuse/core", "@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/select/Select.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectGroup.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectItem.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectLabel.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectScrollDownButton.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectScrollUpButton.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectSeparator.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/SelectValue.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/select/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Tabbed panels.",
+      "dependencies": ["reka-ui", "@vueuse/core"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/vue/ui/tabs/Tabs.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tabs/TabsContent.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tabs/TabsList.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tabs/TabsTrigger.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/tabs/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Toast notifications (vue-sonner) that follow the colour scheme.",
+      "dependencies": ["vue-sonner", "@vueuse/core", "@lucide/vue"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/color-scheme"],
+      "files": [
+        {
+          "path": "registry/vue/ui/toast/Toaster.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/toast/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "color-scheme-toggle",
+      "type": "registry:ui",
+      "title": "Color Scheme Toggle",
+      "description": "Icon button with a light/dark/system menu.",
+      "dependencies": ["@lucide/vue", "reka-ui"],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/button",
+        "@nomadicode/dropdown-menu",
+        "@nomadicode/icon",
+        "@nomadicode/color-scheme"
+      ],
+      "files": [
+        {
+          "path": "registry/vue/ui/color-scheme-toggle/ColorSchemeToggle.vue",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/vue/ui/color-scheme-toggle/index.ts",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+	"$schema": "https://ui.shadcn.com/schema/registry.json",
+	"name": "nomadicode-react",
+	"homepage": "https://ui.nomadicode.com",
+	"items": [
+		{
+			"name": "utils",
+			"type": "registry:lib",
+			"title": "Utils",
+			"description": "cn() helper that merges Tailwind classes.",
+			"dependencies": ["clsx", "tailwind-merge"],
+			"files": [
+				{
+					"path": "registry/react/lib/utils.ts",
+					"type": "registry:lib"
+				}
+			]
+		},
+		{
+			"name": "button",
+			"type": "registry:ui",
+			"title": "Button",
+			"description": "Button with variants, sizes, asChild and a loading state.",
+			"dependencies": ["class-variance-authority", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils", "@nomadicode/spinner"],
+			"files": [
+				{
+					"path": "registry/react/ui/button.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "spinner",
+			"type": "registry:ui",
+			"title": "Spinner",
+			"description": "Animated loading indicator with a status role.",
+			"dependencies": ["lucide-react"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/spinner.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "text",
+			"type": "registry:ui",
+			"title": "Text",
+			"description": "Typography with semantic elements per variant.",
+			"dependencies": ["class-variance-authority", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/text.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "icon",
+			"type": "registry:ui",
+			"title": "Icon",
+			"description": "Decorative lucide icon that follows the text colour.",
+			"dependencies": ["lucide-react"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/icon.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "card",
+			"type": "registry:ui",
+			"title": "Card",
+			"description": "Surface with header, title, description, action, content and footer.",
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/card.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "input",
+			"type": "registry:ui",
+			"title": "Input",
+			"description": "Text input with sizes and invalid styling.",
+			"dependencies": ["class-variance-authority"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/input.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "textarea",
+			"type": "registry:ui",
+			"title": "Textarea",
+			"description": "Auto-sizing multi-line text input.",
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/textarea.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "label",
+			"type": "registry:ui",
+			"title": "Label",
+			"description": "Accessible form label.",
+			"dependencies": ["radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/label.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "checkbox",
+			"type": "registry:ui",
+			"title": "Checkbox",
+			"description": "Checkbox built on Radix.",
+			"dependencies": ["lucide-react", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/checkbox.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "switch",
+			"type": "registry:ui",
+			"title": "Switch",
+			"description": "Toggle switch with sizes.",
+			"dependencies": ["class-variance-authority", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/switch.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "badge",
+			"type": "registry:ui",
+			"title": "Badge",
+			"description": "Small status label with tone variants.",
+			"dependencies": ["class-variance-authority", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/badge.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "avatar",
+			"type": "registry:ui",
+			"title": "Avatar",
+			"description": "User image with fallback and sizes.",
+			"dependencies": ["class-variance-authority", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/avatar.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "separator",
+			"type": "registry:ui",
+			"title": "Separator",
+			"description": "Horizontal or vertical divider.",
+			"dependencies": ["radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/separator.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "skeleton",
+			"type": "registry:ui",
+			"title": "Skeleton",
+			"description": "Loading placeholder.",
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/skeleton.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "alert",
+			"type": "registry:ui",
+			"title": "Alert",
+			"description": "Callout with tone variants and an optional leading icon.",
+			"dependencies": ["class-variance-authority", "lucide-react"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/alert.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "dialog",
+			"type": "registry:ui",
+			"title": "Dialog",
+			"description": "Modal dialog built on Radix.",
+			"dependencies": ["lucide-react", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils", "@nomadicode/button"],
+			"files": [
+				{
+					"path": "registry/react/ui/dialog.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "sheet",
+			"type": "registry:ui",
+			"title": "Sheet",
+			"description": "Dialog that slides in from any side.",
+			"dependencies": ["class-variance-authority", "lucide-react", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils", "@nomadicode/button"],
+			"files": [
+				{
+					"path": "registry/react/ui/sheet.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "dropdown-menu",
+			"type": "registry:ui",
+			"title": "Dropdown Menu",
+			"description": "Menu of actions, checkboxes and radio items.",
+			"dependencies": ["lucide-react", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/dropdown-menu.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "tooltip",
+			"type": "registry:ui",
+			"title": "Tooltip",
+			"description": "Hover/focus hint. Needs TooltipProvider at the app root.",
+			"dependencies": ["radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/tooltip.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "select",
+			"type": "registry:ui",
+			"title": "Select",
+			"description": "Single-value picker built on Radix.",
+			"dependencies": ["lucide-react", "radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/select.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "tabs",
+			"type": "registry:ui",
+			"title": "Tabs",
+			"description": "Tabbed panels built on Radix.",
+			"dependencies": ["radix-ui"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/tabs.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "toast",
+			"type": "registry:ui",
+			"title": "Toast",
+			"description": "Sonner toaster that follows the colour scheme, plus the toast() function.",
+			"dependencies": ["lucide-react", "sonner"],
+			"registryDependencies": ["@nomadicode/utils", "@nomadicode/color-scheme"],
+			"files": [
+				{
+					"path": "registry/react/ui/toast.tsx",
+					"type": "registry:ui"
+				}
+			]
+		},
+		{
+			"name": "color-scheme",
+			"type": "registry:ui",
+			"title": "Color Scheme",
+			"description": "next-themes provider and useColorScheme() hook (light, dark, system).",
+			"dependencies": ["next-themes"],
+			"registryDependencies": ["@nomadicode/utils"],
+			"files": [
+				{
+					"path": "registry/react/ui/color-scheme.tsx",
+					"type": "registry:ui"
+				},
+				{
+					"path": "registry/react/hooks/use-color-scheme.ts",
+					"type": "registry:hook"
+				}
+			]
+		},
+		{
+			"name": "color-scheme-toggle",
+			"type": "registry:ui",
+			"title": "Color Scheme Toggle",
+			"description": "Icon button with a light/dark/system menu.",
+			"dependencies": ["lucide-react"],
+			"registryDependencies": [
+				"@nomadicode/utils",
+				"@nomadicode/button",
+				"@nomadicode/dropdown-menu",
+				"@nomadicode/color-scheme"
+			],
+			"files": [
+				{
+					"path": "registry/react/ui/color-scheme-toggle.tsx",
+					"type": "registry:ui"
+				}
+			]
+		}
+	]
+}

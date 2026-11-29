@@ -1,0 +1,436 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "nomadicode-native",
+  "homepage": "https://ui.nomadicode.com",
+  "items": [
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "Utils",
+      "description": "cn() class merger.",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "registry/native/lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "native-only-animated-view",
+      "type": "registry:ui",
+      "title": "Native Only Animated View",
+      "description": "Animated.View on native, passthrough on web.",
+      "dependencies": ["react-native-reanimated"],
+      "files": [
+        {
+          "path": "registry/native/ui/native-only-animated-view.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "text",
+      "type": "registry:ui",
+      "title": "Text",
+      "description": "Typography with variants; provides TextClassContext.",
+      "dependencies": ["@rn-primitives/slot", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/text.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "icon",
+      "type": "registry:ui",
+      "title": "Icon",
+      "description": "Lucide icon coloured from the surrounding text.",
+      "dependencies": ["lucide-react-native", "nativewind"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/icon.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "spinner",
+      "type": "registry:ui",
+      "title": "Spinner",
+      "description": "ActivityIndicator coloured from the surrounding text.",
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/spinner.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/spinner"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "dependencies": ["@rn-primitives/label"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "dependencies": ["@rn-primitives/checkbox", "lucide-react-native"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/icon"],
+      "files": [
+        {
+          "path": "registry/native/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "dependencies": ["@rn-primitives/switch", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "dependencies": ["@rn-primitives/slot", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "dependencies": ["@rn-primitives/avatar", "class-variance-authority"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "dependencies": ["@rn-primitives/separator"],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "dependencies": ["class-variance-authority", "lucide-react-native"],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/icon"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "dependencies": [
+        "@rn-primitives/dialog",
+        "@rn-primitives/portal",
+        "react-native-reanimated",
+        "react-native-screens",
+        "lucide-react-native"
+      ],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/icon",
+        "@nomadicode/native-only-animated-view"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Side panel built on @rn-primitives/dialog, slid in from `side` with reanimated.",
+      "dependencies": [
+        "@rn-primitives/dialog",
+        "class-variance-authority",
+        "react-native-safe-area-context",
+        "@rn-primitives/portal",
+        "react-native-reanimated",
+        "react-native-screens",
+        "lucide-react-native"
+      ],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/icon",
+        "@nomadicode/native-only-animated-view"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown Menu",
+      "dependencies": [
+        "@rn-primitives/dropdown-menu",
+        "@rn-primitives/portal",
+        "react-native-reanimated",
+        "react-native-screens",
+        "lucide-react-native"
+      ],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/icon",
+        "@nomadicode/native-only-animated-view"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "dependencies": [
+        "@rn-primitives/tooltip",
+        "@rn-primitives/portal",
+        "react-native-reanimated",
+        "react-native-screens"
+      ],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/native-only-animated-view"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "dependencies": [
+        "@rn-primitives/select",
+        "@rn-primitives/portal",
+        "react-native-reanimated",
+        "react-native-screens",
+        "lucide-react-native"
+      ],
+      "registryDependencies": [
+        "@nomadicode/utils",
+        "@nomadicode/text",
+        "@nomadicode/icon",
+        "@nomadicode/native-only-animated-view"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "dependencies": ["@rn-primitives/tabs"],
+      "registryDependencies": ["@nomadicode/utils", "@nomadicode/text"],
+      "files": [
+        {
+          "path": "registry/native/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Toaster (sonner-native) themed with tokens, plus toast().",
+      "dependencies": [
+        "sonner-native",
+        "nativewind",
+        "react-native-gesture-handler",
+        "react-native-reanimated",
+        "react-native-safe-area-context",
+        "react-native-screens",
+        "react-native-svg",
+        "react-native-worklets"
+      ],
+      "registryDependencies": ["@nomadicode/utils"],
+      "files": [
+        {
+          "path": "registry/native/ui/toast.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "color-scheme",
+      "type": "registry:ui",
+      "title": "Color Scheme",
+      "description": "ColorSchemeProvider + useColorScheme: light/dark/system persisted with AsyncStorage.",
+      "dependencies": [
+        "nativewind",
+        "@react-native-async-storage/async-storage"
+      ],
+      "files": [
+        {
+          "path": "registry/native/lib/color-scheme.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/native/ui/color-scheme-provider.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/native/hooks/use-color-scheme.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "color-scheme-toggle",
+      "type": "registry:ui",
+      "title": "Color Scheme Toggle",
+      "description": "Icon button with a light/dark/system menu.",
+      "dependencies": ["lucide-react-native"],
+      "registryDependencies": [
+        "@nomadicode/button",
+        "@nomadicode/dropdown-menu",
+        "@nomadicode/icon",
+        "@nomadicode/text",
+        "@nomadicode/color-scheme"
+      ],
+      "files": [
+        {
+          "path": "registry/native/ui/color-scheme-toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
