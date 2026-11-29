@@ -1,0 +1,55 @@
+name: Release
+
+# Publishes @nomadicode/ui-tokens to GitHub Packages when a GitHub release is published.
+# The release tag must match packages/tokens/package.json: `v<version>` or `tokens-v<version>`.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: "@nomadicode"
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check tag matches package version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version="$(node -p "require('./packages/tokens/package.json').version")"
+          if [ "$TAG" != "v${version}" ] && [ "$TAG" != "tokens-v${version}" ]; then
+            echo "::error::Release tag $TAG does not match package version ${version} (expected v${version} or tokens-v${version})"
+            exit 1
+          fi
+
+      - run: pnpm --filter @nomadicode/ui-tokens typecheck
+      - run: pnpm --filter @nomadicode/ui-tokens test
+      - run: pnpm --filter @nomadicode/ui-tokens build
+
+      # Pre-releases go to the `next` dist-tag so `latest` only moves on full releases.
+      - name: Publish
+        run: pnpm --filter @nomadicode/ui-tokens publish --no-git-checks --tag "$DIST_TAG"
+        env:
+          DIST_TAG: ${{ github.event.release.prerelease && 'next' || 'latest' }}
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
