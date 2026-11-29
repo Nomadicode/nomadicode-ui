@@ -1,0 +1,24 @@
+{
+	"name": "nomadicode-ui",
+	"version": "0.0.0",
+	"private": true,
+	"description": "Nomadicode design system: theme tokens package and shadcn registries for React (Next), Vue (Nuxt) and React Native (Expo).",
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"build": "pnpm -r build",
+		"test": "pnpm -r test",
+		"typecheck": "pnpm -r typecheck",
+		"registry:build": "node scripts/build-registry.mjs",
+		"format": "prettier --write ."
+	},
+	"devDependencies": {
+		"prettier": "^3.9.10",
+		"shadcn": "4.23.1",
+		"shadcn-vue": "2.9.0"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"packageManager": "pnpm@11.17.0"
+}
