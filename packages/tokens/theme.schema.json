@@ -1,0 +1,107 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"title": "Nomadicode theme",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["colors"],
+	"$defs": {
+		"color": {
+			"description": "Any CSS color (hex, rgb(), hsl(), oklch(), named), or one value per scheme. A single value is lifted automatically for dark mode.",
+			"oneOf": [
+				{ "type": "string" },
+				{
+					"type": "object",
+					"additionalProperties": false,
+					"required": ["light", "dark"],
+					"properties": { "light": { "type": "string" }, "dark": { "type": "string" } }
+				}
+			]
+		},
+		"font": {
+			"description": "Font family name, or separate web/native names (native = the family name registered with expo-font; omit native to keep the platform default).",
+			"oneOf": [
+				{ "type": "string", "minLength": 1 },
+				{
+					"type": "object",
+					"additionalProperties": false,
+					"required": ["web"],
+					"properties": { "web": { "type": "string" }, "native": { "type": "string" } }
+				}
+			]
+		},
+		"tokens": {
+			"type": "object",
+			"additionalProperties": false,
+			"propertyNames": {
+				"enum": [
+					"background",
+					"foreground",
+					"card",
+					"card-foreground",
+					"popover",
+					"popover-foreground",
+					"primary",
+					"primary-foreground",
+					"secondary",
+					"secondary-foreground",
+					"muted",
+					"muted-foreground",
+					"accent",
+					"accent-foreground",
+					"destructive",
+					"destructive-foreground",
+					"success",
+					"success-foreground",
+					"warning",
+					"warning-foreground",
+					"border",
+					"input",
+					"ring"
+				]
+			},
+			"patternProperties": { ".*": { "type": "string" } }
+		}
+	},
+	"properties": {
+		"$schema": { "type": "string" },
+		"colors": {
+			"type": "object",
+			"additionalProperties": false,
+			"required": ["primary"],
+			"properties": {
+				"primary": { "$ref": "#/$defs/color" },
+				"secondary": {
+					"$ref": "#/$defs/color",
+					"description": "Defaults to a subtle neutral surface."
+				},
+				"accent": {
+					"$ref": "#/$defs/color",
+					"description": "Hover/active surface. Defaults to a subtle neutral surface."
+				},
+				"neutral": { "enum": ["neutral", "slate", "stone", "zinc"], "default": "neutral" }
+			}
+		},
+		"radius": {
+			"type": "number",
+			"minimum": 0,
+			"maximum": 4,
+			"default": 0.625,
+			"description": "Base radius in rem."
+		},
+		"fonts": {
+			"type": "object",
+			"additionalProperties": false,
+			"properties": {
+				"sans": { "$ref": "#/$defs/font" },
+				"heading": { "$ref": "#/$defs/font", "description": "Defaults to sans." },
+				"mono": { "$ref": "#/$defs/font" }
+			}
+		},
+		"overrides": {
+			"type": "object",
+			"description": "Escape hatch: raw CSS colors that replace generated tokens.",
+			"additionalProperties": false,
+			"properties": { "light": { "$ref": "#/$defs/tokens" }, "dark": { "$ref": "#/$defs/tokens" } }
+		}
+	}
+}

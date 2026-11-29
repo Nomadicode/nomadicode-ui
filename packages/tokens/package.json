@@ -1,0 +1,63 @@
+{
+	"name": "@nomadicode/ui-tokens",
+	"version": "0.1.0",
+	"description": "Theme config and token generator for the Nomadicode design library (Tailwind v4 web + NativeWind v4).",
+	"keywords": [
+		"nomadicode",
+		"design-tokens",
+		"tailwind",
+		"nativewind",
+		"shadcn"
+	],
+	"license": "MIT",
+	"author": "Nomadicode <dev@nomadicode.com>",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Nomadicode/nomadicode-ui.git",
+		"directory": "packages/tokens"
+	},
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com"
+	},
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"bin": {
+		"nomadicode-theme": "./dist/cli.js"
+	},
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js",
+			"require": "./dist/index.cjs"
+		},
+		"./theme.schema.json": "./theme.schema.json",
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist",
+		"theme.schema.json"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"clean": "rm -rf dist",
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"culori": "^4.0.2"
+	},
+	"devDependencies": {
+		"@types/culori": "^4.0.1",
+		"@types/node": "^24.19.2",
+		"tsup": "^9.0.0",
+		"typescript": "~6.0.3",
+		"vitest": "^5.1.2"
+	},
+	"engines": {
+		"node": ">=20"
+	},
+	"homepage": "https://github.com/Nomadicode/nomadicode-ui/tree/main/packages/tokens#readme"
+}
