@@ -1,0 +1,20 @@
+{
+	"name": "@nomadicode/storybook-shared",
+	"private": true,
+	"description": "Theme toolbar and live theme injection shared by the React and Vue Storybooks.",
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@nomadicode/ui-tokens": "workspace:*"
+	},
+	"devDependencies": {
+		"typescript": "~6.0.3",
+		"vitest": "^5.1.2"
+	}
+}

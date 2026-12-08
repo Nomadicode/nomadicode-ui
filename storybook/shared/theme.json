@@ -1,0 +1,6 @@
+{
+	"$schema": "../../packages/tokens/theme.schema.json",
+	"colors": { "primary": "#208eee", "neutral": "neutral" },
+	"radius": 0.625,
+	"fonts": { "sans": "Inter" }
+}

@@ -3,3 +3,6 @@ dist/
 public/r/
 .DS_Store
 *.log
+storybook-static/
+storybook/*/src/theme.css
+*.tsbuildinfo

@@ -28,14 +28,20 @@ jobs:
       - name: Audit dependencies
         run: pnpm audit --prod --audit-level high
 
+      # Storybook and registry packages typecheck against the built tokens package.
+      - name: Build tokens
+        run: pnpm build
+
       - name: Typecheck
         run: pnpm typecheck
 
       - name: Test
         run: pnpm test
 
-      - name: Build tokens
-        run: pnpm build
-
       - name: Build registries
         run: pnpm registry:build
+
+      - name: Build Storybook
+        run: pnpm storybook:build
+        env:
+          NODE_ENV: production

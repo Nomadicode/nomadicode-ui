@@ -6,11 +6,13 @@
 	"license": "MIT",
 	"type": "module",
 	"scripts": {
-		"build": "pnpm -r build",
+		"build": "pnpm --filter @nomadicode/ui-tokens build",
 		"test": "pnpm -r test",
 		"typecheck": "pnpm -r typecheck",
 		"registry:build": "node scripts/build-registry.mjs",
-		"format": "prettier --write ."
+		"format": "prettier --write .",
+		"storybook": "pnpm build && pnpm --parallel --filter \"./storybook/react\" --filter \"./storybook/vue\" storybook",
+		"storybook:build": "pnpm build && pnpm --filter ./storybook/react build && pnpm --filter ./storybook/vue build"
 	},
 	"devDependencies": {
 		"prettier": "^3.9.10",

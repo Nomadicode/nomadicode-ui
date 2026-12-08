@@ -1,0 +1,23 @@
+{
+  "name": "@nomadicode/registry-vue",
+  "private": true,
+  "description": "Source of the Vue registry. Not published: consumed via `shadcn-vue add` and by Storybook.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@lucide/vue": "1.55.0",
+    "@vueuse/core": "^15.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "reka-ui": "^2.11.0",
+    "tailwind-merge": "^3.7.0",
+    "vue": "^3.5.43",
+    "vue-sonner": "^2.0.9"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.3.13"
+  }
+}
